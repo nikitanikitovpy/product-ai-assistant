@@ -1,0 +1,12 @@
+{
+  "Apple": 0,
+  "Samsung": 1,
+  "Xiaomi": 2,
+  "Google": 3,
+  "Huawei": 4,
+  "Unknown": 5,
+  "Nokia": 6,
+  "Asus": 7,
+  "Sony": 8,
+  "Lenovo": 9
+}
